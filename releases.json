@@ -7,10 +7,10 @@
                     "tag":  "windows-1011883"
                 },
     "android":  {
-                    "version":  "ASLabel360 1.1.18 R7.81 Native",
-                    "date":  "2026-12-17T20:49:56Z",
+                    "version":  "ASLabel360 1.1.18 R7.84 Native",
+                    "date":  "2026-12-18T15:20:29Z",
                     "size":  557839,
-                    "sha":  "cc7ba63354bf70a58c80744a67be38dd651999bd54c31bc3f44949db740bf169",
-                    "tag":  "android-1011883"
+                    "sha":  "4143de32ebce20820294025374a9607368b3719f5b22037b3dec5b7fa5c83277",
+                    "tag":  "android-1011884"
                 }
 }
