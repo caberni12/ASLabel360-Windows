@@ -1,16 +1,16 @@
 {
     "windows":  {
-                    "version":  "ASLabel360 Windows 1.1.19.0",
-                    "date":  "2026-12-21T15:51:45Z",
-                    "size":  19204560,
-                    "sha":  "96ff04eab4bc63109c58aebe46888a767fb49aa7837e7a0fe55753b2f2b51369",
-                    "tag":  "windows-1011900"
+                    "version":  "ASLabel360 Windows 1.1.19.1",
+                    "date":  "2026-12-21T22:17:01Z",
+                    "size":  19207120,
+                    "sha":  "556048b28e10379cd14a6f1d7c90de10aab43e08eb623345314a89fd0f9a0d52",
+                    "tag":  "windows-1011901"
                 },
     "android":  {
-                    "version":  "ASLabel360 1.1.18 R7.95 Native",
-                    "date":  "2026-12-21T15:48:33Z",
+                    "version":  "ASLabel360 1.1.18 R7.96",
+                    "date":  "2026-12-21T22:16:27Z",
                     "size":  578375,
-                    "sha":  "5ab5d402af334f16e0e6d0e492629e7e9f1abfc6a849639bbf480a0e11fc90c4",
-                    "tag":  "android-1011900"
+                    "sha":  "b8ea810f0bedf99a3326c52533254f786f64bc122bb9dafb7b857dd6c7d45b5f",
+                    "tag":  "android-1011901"
                 }
 }
